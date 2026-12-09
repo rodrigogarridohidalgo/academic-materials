@@ -16,3 +16,4 @@ Seminario — 10 de diciembre de 2026
 - [Resumen ejecutivo del seminario](ND_Resumen_Ejecutivo_Seminario.pdf)
 - [Aplicaciones empresariales](ND_Aplicaciones_Empresariales.pdf)
 - [Oportunidades de investigación académica](ND_Oportunidades_Investigacion_Academica.pdf)
+- [Descargar presentación PowerPoint (17,4 MB)](./Garrido_NarrativeDynamics_10-12-26.pptx?raw=true)
