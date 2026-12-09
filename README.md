@@ -4,11 +4,11 @@ Facultad de Ingeniería y Ciencias, Universidad Adolfo Ibáñez.
 
 ## Archivos
 
-- [Presentación PowerPoint](material/Presentacion.pptx)
-- [Curriculum vitae](material/CV_Rodrigo_Garrido.pdf)
-- [Documento 1](material/Documento_1.pdf)
-- [Documento 2](material/Documento_2.pdf)
-- [Documento 3](material/Documento_3.pdf)
+- [Presentación PowerPoint](material/Garrido_NarrativeDynamics_10-12-26.pptx)
+- [Curriculum vitae](material/Curriculum_Rodrigo_Garrido_11-26.pdf)
+- [Documento 1](material/ND_Resumen_Ejecutivo_Seminario.pdf)
+- [Documento 2](material/ND_Aplicaciones_Empresariales.pdf)
+- [Documento 3](material/ND_Oportunidades_Investigacion_Academica.pdf)
 
 ## Publicación
 
